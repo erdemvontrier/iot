@@ -1,0 +1,28 @@
+{
+  "id": "0.6497289369845951",
+  "name": "iot",
+  "collections": [
+    {
+      "id": "0.8307438165744696",
+      "name": "sicaklik request",
+      "requests": [
+        {
+          "id": "0.4030601749452587",
+          "name": "sicaklik",
+          "url": "coap://192.168.1.24:5683/sicaklik",
+          "method": "GET",
+          "queryParams": [],
+          "headers": [],
+          "payload": "",
+          "payloadType": "text",
+          "preScript": "",
+          "postScript": ""
+        }
+      ]
+    }
+  ],
+  "environments": [],
+  "activeEnvironmentId": "",
+  "mockPort": 5683,
+  "mockRoutes": []
+}
