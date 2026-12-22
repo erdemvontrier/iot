@@ -55,7 +55,7 @@ void setup() {
   Serial.print("\nCep telefonunda Alinan IP adresi: ");
   Serial.println(WiFi.localIP());
 
-  mqtt_istemci.begin("c205-motor.cloud.shiftr.io", wifi_istemci);
+  mqtt_istemci.begin("", wifi_istemci);
   mqtt_istemci.onMessage(msj_geldi);
 
   config.api_key = API_KEY;

@@ -11,7 +11,7 @@ MQTTClient mqtt_istemci;
 
 void baglan()
 {
-  while (mqtt_istemci.connect("erdem_esp", "iot-2027", "your password") == false)
+  while (mqtt_istemci.connect("erdem_esp", "iot-2027", "mqtt password") == false)
   {
     Serial.print(".");
     delay(250);
@@ -33,7 +33,7 @@ void baglan()
     Serial.print("Cep telefonunda alinan IP adresi: ");
     Serial.println(WiFi.localIP());
 
-    mqtt_istemci.begin("iot-2027.cloud.shiftr.io", wifi_istemci);
+    mqtt_istemci.begin("mqtt ip", wifi_istemci);
   }
 
   void loop()
@@ -45,6 +45,6 @@ void baglan()
       baglan();
 
     delay(2000);
-    mqtt_istemci.publish("ogrenci_no", "202413171082");
+    mqtt_istemci.publish("ogrenci_no", "student no");
   }
 

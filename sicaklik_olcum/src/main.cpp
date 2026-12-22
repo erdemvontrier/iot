@@ -12,7 +12,7 @@ WiFiClient wifi_istemci;
 MQTTClient mqtt_istemci;
 
 void baglan(){
-  while(!mqtt_istemci.connect("Grup16_Erdem", "c205-grup", "your password")){
+  while(!mqtt_istemci.connect("Grup16_Erdem", "c205-grup", "mqtt password")){
     Serial.print(".");
     delay(250);
   };
@@ -36,7 +36,7 @@ void setup() {
 
   Serial.println("Local IP:" + WiFi.localIP().toString());
 
-  mqtt_istemci.begin("c205-grup.cloud.shiftr.io", wifi_istemci);
+  mqtt_istemci.begin("mqtt url", wifi_istemci);
 }
 
 void loop() {

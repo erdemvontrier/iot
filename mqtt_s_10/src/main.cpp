@@ -13,7 +13,7 @@ MQTTClient mqtt_istemci;
 
 void baglan()
 {
-  while (mqtt_istemci.connect("Grup16_Erdem", "grupbilgisi", "your password") == false)
+  while (mqtt_istemci.connect("Grup16_Erdem", "grupbilgisi", "mqtt password") == false)
   {
     Serial.print(".");
     delay(250);
@@ -58,7 +58,7 @@ void msj_geldi(String &konu, String &gelen_veri)
     Serial.print("Cep telefonunda alinan IP adresi: ");
     Serial.println(WiFi.localIP());
 
-    mqtt_istemci.begin("grupbilgisi.cloud.shiftr.io", wifi_istemci);
+    mqtt_istemci.begin("mqtt ip", wifi_istemci);
     mqtt_istemci.onMessage(msj_geldi);
   }
 

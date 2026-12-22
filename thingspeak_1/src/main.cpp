@@ -43,7 +43,7 @@ void setup() {
 
   Serial.println("Local IP:" + WiFi.localIP().toString());
   ThingSpeak.begin(wifi_istemci);
-  mqtt_istemci.begin("deneme12345.cloud.shiftr.io", wifi_istemci2);
+  mqtt_istemci.begin("mqtt url", wifi_istemci2);
 }
 
 void loop() {

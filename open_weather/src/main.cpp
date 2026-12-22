@@ -8,7 +8,6 @@ const char* password = "your password";
 
 #define x 82
 
-
 #define D0 2 
 
 String url = "http://api.openweathermap.org/data/2.5/weather?q=istanbul&units=metric&appid=your-api-key";

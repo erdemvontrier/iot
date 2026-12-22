@@ -10,7 +10,7 @@ const char *sifre = "your password";
 WiFiClient wifi_istemci;
 WiFiUDP udp;
 Coap coap(udp);
-IPAddress sunucu_IP_si(192,168,1,24);
+IPAddress sunucu_IP_si(); //ip address
 int port_no = 5683;
 int no1 = 1001;
 int no2 = 1082;
