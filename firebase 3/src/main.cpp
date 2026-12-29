@@ -69,23 +69,13 @@ void setup() {
 int erdem = 82;
 int mali = 1;
 void loop() {
-  if (Firebase.ready()) {
-    if (Firebase.RTDB.getFloat(&fbdo, "Sifre_Grup16")) {
-      float pass = fbdo.floatData();
-      float y = pass * ip_last_f;
+  while(!Firebase.RTDB.getFloat(&fbdo, "Sifre_Grup16")) delay(1000);
+  float pass = fbdo.floatData();
+  float y = pass*ip_last_f;
 
-      String sonuc = String(pass) + "-" + String(y) + "-" + String(ip_last_f);
-      Serial.println(sonuc);
-
-      // Aynı düğümü bozmamak için farklı bir yola yazıyoruz
-      if (Firebase.RTDB.setString(&fbdo, "Sonuc_Grup16", sonuc)) {
-        Serial.println("Firebase'e yazildi.");
-      } else {
-        Serial.println("Yazma hatasi: " + fbdo.errorReason());
-      }
-    } else {
-      Serial.println("Okuma hatasi: " + fbdo.errorReason());
-    }
-  }
+  delay(2000);
+  String asdqwerd = String(pass) + "-" + String(y) + "-" + String(ip_last_f);
+  Serial.println(asdqwerd);
+  Firebase.RTDB.setString(&fbdo, "Sifre_Grup16", asdqwerd);
   delay(2000);
 }
