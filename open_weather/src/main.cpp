@@ -10,7 +10,7 @@ const char* password = "your password";
 
 #define D0 2 
 
-String url = "http://api.openweathermap.org/data/2.5/weather?q=istanbul&units=metric&appid=your-api-key";
+String url = "openweathermap api";
 
 void setup() {
   Serial.begin(115200);
